@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>设计师转行模拟器</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&family=DotGothic16&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'ZCOOL KuaiLe', 'DotGothic16', sans-serif;
+        background-color: #2d2d2d;
+        color: #e5e5e5;
+        overflow: hidden;
+        image-rendering: pixelated;
+      }
+      /* Pixelated Checkerboard */
+      .bg-pixel-pattern {
+        background-color: #1a1b26;
+        background-image: 
+          linear-gradient(45deg, #24283b 25%, transparent 25%), 
+          linear-gradient(-45deg, #24283b 25%, transparent 25%), 
+          linear-gradient(45deg, transparent 75%, #24283b 75%), 
+          linear-gradient(-45deg, transparent 75%, #24283b 75%);
+        background-size: 40px 40px;
+        background-position: 0 0, 0 20px, 20px -20px, -20px 0px;
+      }
+      .pixel-shadow {
+         box-shadow: 8px 8px 0px 0px rgba(0,0,0,0.5);
+      }
+      /* Custom scrollbar for text area if needed */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #1f2937; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #4b5563; 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.25",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
